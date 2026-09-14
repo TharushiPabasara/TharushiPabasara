@@ -10,7 +10,7 @@
 
 ###
 
-<h4 align="left">📚 I'm currently learning how to do software development<br>🎯 Goals: To be a good QA engineer<br>🎲 Currently building skills in programming and automation/ manual testing</h4>
+<h4 align="left">📚 I'm currently learning how to do software development<br>🎯 Goals: To be a good IT professional <br>🎲 Currently building skills in programming and other skills</h4>
 
 ###
 
